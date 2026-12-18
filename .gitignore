@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+
+# Editors / logs
+*.log
+.idea/
+.vscode/
+.DS_Store
