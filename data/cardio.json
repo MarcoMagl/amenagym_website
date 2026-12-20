@@ -1,0 +1,1193 @@
+[
+ {
+  "idx": 3,
+  "name": "AMENA’GYM ECON",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3249,00",
+  "speed": "25 km/h",
+  "incline": null,
+  "motor": "Moteur\n8CV",
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran tactile"
+  ],
+  "image": "c003.jpg"
+ },
+ {
+  "idx": 4,
+  "name": "AMENA’GYM PRIME 215X",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "6999,99",
+  "speed": "20 km/h",
+  "incline": null,
+  "motor": "Moteur\n7CV",
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile 21,5 pouces."
+  ],
+  "image": "c004.jpg"
+ },
+ {
+  "idx": 5,
+  "name": "AMENA’GYM ULTRA",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "7999,99",
+  "speed": "25 km/h",
+  "incline": null,
+  "motor": "Moteur\n7CV",
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile 21,5 pouces."
+  ],
+  "image": "c005.jpg"
+ },
+ {
+  "idx": 6,
+  "name": "AMENA’GYM HT 250",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "1170,00",
+  "speed": "18 km/h",
+  "incline": null,
+  "motor": "Moteur\n4CV",
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c006.jpg"
+ },
+ {
+  "idx": 7,
+  "name": "AMENA’GYM HT 350",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "1270,00",
+  "speed": "18 km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran tactile"
+  ],
+  "image": "c007.jpg"
+ },
+ {
+  "idx": 8,
+  "name": "AMENA’GYM CURVE",
+  "cat_fr": "Curve",
+  "cat_en": "Curve trainer",
+  "price": "2949,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "3 niveaux de résistance",
+  "features": [
+   "3 niveaux de résistance"
+  ],
+  "image": ""
+ },
+ {
+  "idx": 9,
+  "name": "ACTIVE X TREADMILL",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "7449,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option double écran",
+   "tactile"
+  ],
+  "image": "c009.jpg"
+ },
+ {
+  "idx": 10,
+  "name": "ACTIVE PREMIER LINE",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3390,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Touch Screen Console Edition."
+  ],
+  "image": "c010.jpg"
+ },
+ {
+  "idx": 11,
+  "name": "ACTIVE PREMIER LINE",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3590,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "LED Console Edition."
+  ],
+  "image": "c011.jpg"
+ },
+ {
+  "idx": 12,
+  "name": "ACTIVE SILVER LINE",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "2850,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran tactile."
+  ],
+  "image": "c012.jpg"
+ },
+ {
+  "idx": 13,
+  "name": "ACTIVE PREMIUM LINE",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3990,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "LED Console Edition"
+  ],
+  "image": ""
+ },
+ {
+  "idx": 14,
+  "name": "ELLIPSE T-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "6600,00",
+  "speed": "24 km/h",
+  "incline": "Pente 20%",
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran LED de 18,5 pouces.",
+   "*Option écran tactile",
+   "12 programmes d’exercices, 3 programmes"
+  ],
+  "image": "c014.jpg"
+ },
+ {
+  "idx": 15,
+  "name": "ELLIPSE Q-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "4020,00",
+  "speed": "24 km/h",
+  "incline": "Pente 20%",
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran LED de 10,5 pouces.",
+   "*Option écran tactile",
+   "8 programmes d’exercices, 3 programmes"
+  ],
+  "image": "c015.jpg"
+ },
+ {
+  "idx": 16,
+  "name": "ELLIPSE F-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "5324,00",
+  "speed": "22 km/h",
+  "incline": "Pente 15%",
+  "motor": null,
+  "belt": "1600 × 550 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran tactile LED de 21,5 pouces.",
+   "4 programmes d’exercices (luge, vibration,"
+  ],
+  "image": "c016.jpg"
+ },
+ {
+  "idx": 17,
+  "name": "IMPULSE TREADMILL",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3749,00",
+  "speed": "20 km/h",
+  "incline": "Pente 15%",
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran 6 LED Matrix 8 x 16.",
+   "4 programmes prédéfinis."
+  ],
+  "image": "c017.jpg"
+ },
+ {
+  "idx": 18,
+  "name": "IMPULSE RT500",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "4579,00",
+  "speed": "20km/h",
+  "incline": "Pente 15%",
+  "motor": null,
+  "belt": "16 × 40 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "6 programmes prédéfinis."
+  ],
+  "image": "c018.jpg"
+ },
+ {
+  "idx": 19,
+  "name": "IMPULSE LIGHT",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "4022,79",
+  "speed": "20km/h",
+  "incline": "Pente 15%",
+  "motor": null,
+  "belt": "16 × 40 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "9 programmes prédéfinis."
+  ],
+  "image": "c019.jpg"
+ },
+ {
+  "idx": 20,
+  "name": "AMENA’GYM ECO TFT/LED",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "4000,00",
+  "speed": "25 km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "600 × 1600 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile 21,5 pouces."
+  ],
+  "image": "c020.jpg"
+ },
+ {
+  "idx": 21,
+  "name": "SALTER FAST 70",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "2668,00",
+  "speed": "20km/h",
+  "incline": "Pente -3%",
+  "motor": null,
+  "belt": "580 × 1570 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile 21,6 pouces."
+  ],
+  "image": "c021.jpg"
+ },
+ {
+  "idx": 22,
+  "name": "SALTER FAST 85",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3422,00",
+  "speed": "23km/h",
+  "incline": "Pente -3%",
+  "motor": null,
+  "belt": "580 × 1630 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c022.jpg"
+ },
+ {
+  "idx": 23,
+  "name": "SALTER RS LINE",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "2800,00",
+  "speed": "20km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "560 × 1500 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "7 programmes prédéfinis.",
+   "Bluetooth."
+  ],
+  "image": "c023.jpg"
+ },
+ {
+  "idx": 24,
+  "name": "SALTER TERRA",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "1499,00",
+  "speed": "20km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "510 × 1400 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "24 programmes prédéfinis."
+  ],
+  "image": "c024.jpg"
+ },
+ {
+  "idx": 25,
+  "name": "SALTER T-40",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "1235,00",
+  "speed": "18km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "15 programmes prédéfinis."
+  ],
+  "image": "c025.jpg"
+ },
+ {
+  "idx": 26,
+  "name": "SALTER T-50",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "899,00",
+  "speed": "18km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "32 niveaux de résistance",
+  "features": [
+   "32 niveaux de résistance."
+  ],
+  "image": "c026.jpg"
+ },
+ {
+  "idx": 27,
+  "name": "SALTER RUN",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "899,00",
+  "speed": "20km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "12 programmes prédéfinis"
+  ],
+  "image": "c027.jpg"
+ },
+ {
+  "idx": 28,
+  "name": "LAROQ SERIE 13",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "2058,10",
+  "speed": "22km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "1370 × 520 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "12 programmes prédéfinis"
+  ],
+  "image": "c028.jpg"
+ },
+ {
+  "idx": 29,
+  "name": "LAROQ SERIE 17",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "7181,00",
+  "speed": "25km/h",
+  "incline": "Pente -3%",
+  "motor": null,
+  "belt": "1570 × 580 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "12 programmes prédéfinis"
+  ],
+  "image": "c029.jpg"
+ },
+ {
+  "idx": 30,
+  "name": "LAROQ SERIE 21",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "10221,00",
+  "speed": "20km/h",
+  "incline": "Pente -3%",
+  "motor": null,
+  "belt": "1570 × 580 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c030.jpg"
+ },
+ {
+  "idx": 31,
+  "name": "LAROQ SERIE 27",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "12000,00",
+  "speed": "20km/h",
+  "incline": "Pente -3%",
+  "motor": null,
+  "belt": "1570 × 580 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile HD 15,6 pouces"
+  ],
+  "image": "c031.jpg"
+ },
+ {
+  "idx": 32,
+  "name": "TOORX EVO TFT",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "5999,00",
+  "speed": "24km/h",
+  "incline": "Pente 15%",
+  "motor": null,
+  "belt": "1640 × 600 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile HD 15,6 pouces.",
+   "15 programmes prédéfinis."
+  ],
+  "image": "c032.jpg"
+ },
+ {
+  "idx": 33,
+  "name": "AMENA’GYM WT 100",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "1249,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c033.jpg"
+ },
+ {
+  "idx": 34,
+  "name": "LAROQ CURVE",
+  "cat_fr": "Curve",
+  "cat_en": "Curve trainer",
+  "price": "6500,00",
+  "speed": "30km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "1500 × 480 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "6 programmes prédéfinis."
+  ],
+  "image": "c034.jpg"
+ },
+ {
+  "idx": 35,
+  "name": "SALTER CURVE",
+  "cat_fr": "Curve",
+  "cat_en": "Curve trainer",
+  "price": "2552,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "480 × 1600 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": "4 niveaux de résistance",
+  "features": [
+   "4 niveaux de résistance."
+  ],
+  "image": "c035.jpg"
+ },
+ {
+  "idx": 36,
+  "name": "ELLIPSE C-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "4770,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "1800 × 5000 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran LED de 10 pouces par pile.",
+   "7 programmes prédéfinis."
+  ],
+  "image": "c036.jpg"
+ },
+ {
+  "idx": 37,
+  "name": "ELLIPSE S-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "2487,50",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "1800 × 2500 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Écran LED de 10 pouces par pile.",
+   "7 programmes prédéfinis."
+  ],
+  "image": "c037.jpg"
+ },
+ {
+  "idx": 38,
+  "name": "ELLIPSE P-FIT",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "2600,00",
+  "speed": "20km/h",
+  "incline": null,
+  "motor": null,
+  "belt": "1600 × 600 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Résistance magnétique."
+  ],
+  "image": "c038.jpg"
+ },
+ {
+  "idx": 39,
+  "name": "NORDI TRACK 2450",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "3299,00",
+  "speed": "22km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile pivotant HD 24 pouces.",
+   "15 programmes prédéfinis."
+  ],
+  "image": "c039.jpg"
+ },
+ {
+  "idx": 40,
+  "name": "NORDI TRACK X24",
+  "cat_fr": "Tapis de course",
+  "cat_en": "Treadmill",
+  "price": "4299,00",
+  "speed": "20km/h",
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Ecran tactile HD 24 pouces.",
+   "15 programmes prédéfinis."
+  ],
+  "image": "c040.jpg"
+ },
+ {
+  "idx": 42,
+  "name": "AMENA’GYM ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "999,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Unité FAN.",
+   "Niveaux de résistance : 16 niveaux.",
+   "1 programme manuel + 8 programmes prédéfinis."
+  ],
+  "image": ""
+ },
+ {
+  "idx": 43,
+  "name": "SALTER ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "699,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Unité FAN magnétique.",
+   "Résistance : 8 niveaux.",
+   "Programme : temps, calories, compteur, distance"
+  ],
+  "image": "c043.jpg"
+ },
+ {
+  "idx": 44,
+  "name": "LIVEPRO WATER ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "1295,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Résistances : ~",
+   "Programmes : temps, calories, tours,"
+  ],
+  "image": "c044.jpg"
+ },
+ {
+  "idx": 45,
+  "name": "AMENA’GYM WATER ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "700,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c045.jpg"
+ },
+ {
+  "idx": 46,
+  "name": "XEBEX ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "1250,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Unité FAN.",
+   "Résistance : 10 niveaux.",
+   "9 affichages prédéfinis + programmes"
+  ],
+  "image": "c046.jpg"
+ },
+ {
+  "idx": 47,
+  "name": "UNLIMITED RW 300",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "1295,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "26 niveaux de résistance",
+  "features": [
+   "Unité FAN magnétique.",
+   "26 niveaux de résistances",
+   "Console 5 pouces avec application IFIT"
+  ],
+  "image": "c047.jpg"
+ },
+ {
+  "idx": 48,
+  "name": "UNLIMITED RW 300",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "999,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "26 niveaux de résistance",
+  "features": [
+   "Unité FAN magnétique.",
+   "26 niveaux de résistances",
+   "Console 5 pouces avec application IFIT"
+  ],
+  "image": "c048.jpg"
+ },
+ {
+  "idx": 49,
+  "name": "UNLIMITED RW 900",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "1799,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "26 niveaux de résistance",
+  "features": [
+   "Unité FAN magnétique.",
+   "26 niveaux de résistances",
+   "Console 24 pouces avec application IFIT"
+  ],
+  "image": "c049.jpg"
+ },
+ {
+  "idx": 50,
+  "name": "UNLIMITED H5 ROWER",
+  "cat_fr": "Rameur",
+  "cat_en": "Rower",
+  "price": "1295,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": "9 niveaux de résistance",
+  "features": [
+   "Unité FAN magnétique.",
+   "9 niveaux de résistances",
+   "8 programmes préinstallés .",
+   "Console avec écran LCD Matrix de 5.25"
+  ],
+  "image": "c050.jpg"
+ },
+ {
+  "idx": 52,
+  "name": "AMENA’GYM ULTRA ELLIPTICAL",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "3199,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran tactile 15,6 pouces."
+  ],
+  "image": "c052.jpg"
+ },
+ {
+  "idx": 53,
+  "name": "AMENA’GYM PRIME ELLIPTICAL",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "3199,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran tactile 15,6 pouces."
+  ],
+  "image": ""
+ },
+ {
+  "idx": 54,
+  "name": "AMENA’GYM ACTIVE ELLIPTICAL",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "3600,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces."
+  ],
+  "image": ""
+ },
+ {
+  "idx": 55,
+  "name": "AMENA’GYM ELLIPTICAL E2L",
+  "cat_fr": "Elliptique",
+  "cat_en": "Elliptical",
+  "price": "3900,00",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces."
+  ],
+  "image": "c055.jpg"
+ },
+ {
+  "idx": 57,
+  "name": "AMENA’GYM PRIME VELO DROIT",
+  "cat_fr": "Vélo droit",
+  "cat_en": "Upright bike",
+  "price": "1499,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c057.jpg"
+ },
+ {
+  "idx": 58,
+  "name": "AMENA’GYM VELO DROIT E2L",
+  "cat_fr": "Vélo droit",
+  "cat_en": "Upright bike",
+  "price": "1999,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c058.jpg"
+ },
+ {
+  "idx": 59,
+  "name": "AMENA’GYM VELO SPINNING",
+  "cat_fr": "Vélo droit",
+  "cat_en": "Upright bike",
+  "price": null,
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c059.jpg"
+ },
+ {
+  "idx": 61,
+  "name": "AMENA’GYM PRIME VELO RECUMBENT",
+  "cat_fr": "Vélo allongé",
+  "cat_en": "Recumbent bike",
+  "price": "1799,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c061.jpg"
+ },
+ {
+  "idx": 62,
+  "name": "AMENA’GYM ULTRA VELO RECUMBENT",
+  "cat_fr": "Vélo allongé",
+  "cat_en": "Recumbent bike",
+  "price": "2799,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c062.jpg"
+ },
+ {
+  "idx": 63,
+  "name": "AMENA’GYM VELO RECUMBENT E2L",
+  "cat_fr": "Vélo allongé",
+  "cat_en": "Recumbent bike",
+  "price": "2099,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c063.jpg"
+ },
+ {
+  "idx": 65,
+  "name": "AMENA’GYM ULTRA CLIMBER",
+  "cat_fr": "Climber",
+  "cat_en": "Climber",
+  "price": "6599,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c065.jpg"
+ },
+ {
+  "idx": 66,
+  "name": "AMENA’GYM PRIME CLIMBER",
+  "cat_fr": "Climber",
+  "cat_en": "Climber",
+  "price": null,
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c066.jpg"
+ },
+ {
+  "idx": 67,
+  "name": "AMENA’GYM ECON CLIMBER",
+  "cat_fr": "Climber",
+  "cat_en": "Climber",
+  "price": "4699,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [
+   "Option écran",
+   "tactile 15,6 pouces.",
+   "Apps intégrées"
+  ],
+  "image": "c067.jpg"
+ },
+ {
+  "idx": 68,
+  "name": "AMENA’GYM ULTRA CLIMBER",
+  "cat_fr": "Climber",
+  "cat_en": "Climber",
+  "price": null,
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": null,
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": ""
+ },
+ {
+  "idx": 70,
+  "name": "AMENA’GYM REFORMER",
+  "cat_fr": "Reformer",
+  "cat_en": "Reformer",
+  "price": "2599,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "245 × 70 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c070.jpg"
+ },
+ {
+  "idx": 71,
+  "name": "REFORMER CLASSIC",
+  "cat_fr": "Reformer",
+  "cat_en": "Reformer",
+  "price": "2999,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "253 × 80 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": "c071.jpg"
+ },
+ {
+  "idx": 72,
+  "name": "REFORMER AIR",
+  "cat_fr": "Reformer",
+  "cat_en": "Reformer",
+  "price": "2388,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "253 × 73 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": ""
+ },
+ {
+  "idx": 73,
+  "name": "REFORMER ACTIVE",
+  "cat_fr": "Reformer",
+  "cat_en": "Reformer",
+  "price": "2999,99",
+  "speed": null,
+  "incline": null,
+  "motor": null,
+  "belt": "237 × 73 cm",
+  "weight": null,
+  "max_user": null,
+  "resistance": null,
+  "features": [],
+  "image": ""
+ }
+]
