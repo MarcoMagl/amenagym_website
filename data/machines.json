@@ -1,0 +1,2764 @@
+[
+ {
+  "idx": 1,
+  "name": "LAT PULLDOWN",
+  "series": "ULTRA",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": "117.5",
+  "dims": "153 × 129 × 222 cm",
+  "art": null,
+  "features": [
+   "Réglage assise et",
+   "Unilateral, poignées",
+   "pivotante, divergent"
+  ],
+  "image": "m001.jpg"
+ },
+ {
+  "idx": 2,
+  "name": "LAT PULLDOWN",
+  "series": "ECON",
+  "price": "1999,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "131 × 129 × 202 cm",
+  "art": null,
+  "features": [
+   "Réglage assise",
+   "2-en-1"
+  ],
+  "image": "m002.jpg"
+ },
+ {
+  "idx": 3,
+  "name": "LAT PULLDOWN",
+  "series": "ECON V2",
+  "price": "2497,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "164 × 149 × 190 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ",
+   "Divergent Uni-lateral"
+  ],
+  "image": "m003.jpg"
+ },
+ {
+  "idx": 4,
+  "name": "PEC FLY/REAR DELT",
+  "series": "ECON",
+  "price": "2197,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "131 × 129 × 202 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ",
+   "2-en-1"
+  ],
+  "image": "m004.jpg"
+ },
+ {
+  "idx": 5,
+  "name": "PEC FLY/REAR DELT",
+  "series": "ULTRA",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": "122.5",
+  "dims": "131 × 129 × 202 cm",
+  "art": "ART00000537",
+  "features": [
+   "Réglage assise et",
+   "Possibilité de"
+  ],
+  "image": "m005.jpg"
+ },
+ {
+  "idx": 6,
+  "name": "PEC FLY/REAR DELT",
+  "series": "PRIME",
+  "price": "2475,99",
+  "cur": "€",
+  "weight": "114",
+  "dims": "147 × 146 × 198 cm",
+  "art": null,
+  "features": [
+   "Amplitude Convergente",
+   "2-en-1"
+  ],
+  "image": "m006.jpg"
+ },
+ {
+  "idx": 7,
+  "name": "PEC FLY/REAR DELT",
+  "series": "DIGITAL STRENGTH",
+  "price": "3524,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "145 × 146 × 198 cm",
+  "art": null,
+  "features": [
+   "Mode : Standard, Excentrique,",
+   "Isokinétique, Elastique",
+   "2-en-1",
+   "Ecran tactile 10,1 pouces"
+  ],
+  "image": "m007.jpg"
+ },
+ {
+  "idx": 8,
+  "name": "SHOULDER PRESS",
+  "series": "ECON",
+  "price": "2399,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "150 × 140 × 160 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ",
+   "Monobloc"
+  ],
+  "image": "m008.jpg"
+ },
+ {
+  "idx": 9,
+  "name": "SHOULDER PRESS",
+  "series": "PRIME",
+  "price": "2197,99",
+  "cur": "€",
+  "weight": "80",
+  "dims": "160 × 135 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ",
+   "Unilateral"
+  ],
+  "image": "m009.jpg"
+ },
+ {
+  "idx": 10,
+  "name": "SHOULDER PRESS",
+  "series": "ULTRA",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "80",
+  "dims": "160 × 144 × 160 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ",
+   "Unilateral"
+  ],
+  "image": "m010.jpg"
+ },
+ {
+  "idx": 11,
+  "name": "SHOULDER PRESS CONVERGENT",
+  "series": "ELL",
+  "price": "2699,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage assise",
+   "Réglage de l’angle du dossier"
+  ],
+  "image": "m011.jpg"
+ },
+ {
+  "idx": 12,
+  "name": "LATERAL RISES",
+  "series": "ECON",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "131 × 129 × 160 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ"
+  ],
+  "image": "m012.jpg"
+ },
+ {
+  "idx": 13,
+  "name": "LATERAL RISES",
+  "series": "ULTRA",
+  "price": "3197,99",
+  "cur": "€",
+  "weight": "115",
+  "dims": "131 × 129 × 160 cm",
+  "art": null,
+  "features": [
+   "Réglage assise/départ"
+  ],
+  "image": "m013.jpg"
+ },
+ {
+  "idx": 14,
+  "name": "BELT SQUAT",
+  "series": "PRIME",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "210 × 62 × 50 cm",
+  "art": null,
+  "features": [],
+  "image": "m014.jpg"
+ },
+ {
+  "idx": 15,
+  "name": "BELT SQUAT",
+  "series": "ULTRA",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "210 × 62 × 50 cm",
+  "art": null,
+  "features": [],
+  "image": "m015.jpg"
+ },
+ {
+  "idx": 16,
+  "name": "TRICEPS EXTENSION",
+  "series": "PRIME",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": "99",
+  "dims": null,
+  "art": null,
+  "features": [
+   "2-en-1"
+  ],
+  "image": "m016.jpg"
+ },
+ {
+  "idx": 17,
+  "name": "TRICEPS EXTENSION",
+  "series": "ULTRA",
+  "price": "3099,99",
+  "cur": "€",
+  "weight": "115",
+  "dims": null,
+  "art": null,
+  "features": [
+   "2-en-1"
+  ],
+  "image": "m017.jpg"
+ },
+ {
+  "idx": 18,
+  "name": "TIRAGE ISO LATERAL",
+  "series": "ULTRA",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "149 × 132 × 162 cm",
+  "art": null,
+  "features": [
+   "Amplitude Convergente"
+  ],
+  "image": "m018.jpg"
+ },
+ {
+  "idx": 19,
+  "name": "TIRAGE ISO LATERAL",
+  "series": "RL",
+  "price": "2599,99",
+  "cur": "€",
+  "weight": "115",
+  "dims": "149 × 132 × 162 cm",
+  "art": null,
+  "features": [
+   "Amplitude"
+  ],
+  "image": "m019.jpg"
+ },
+ {
+  "idx": 20,
+  "name": "TIRAGE ISO LATERAL",
+  "series": "ELL",
+  "price": "2599,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "149 × 132 × 162 cm",
+  "art": null,
+  "features": [
+   "Amplitude"
+  ],
+  "image": "m020.jpg"
+ },
+ {
+  "idx": 21,
+  "name": "BICEPS/TRICEPS",
+  "series": "PRIME",
+  "price": "2799,99",
+  "cur": "€",
+  "weight": "99",
+  "dims": null,
+  "art": null,
+  "features": [
+   "2-en-1"
+  ],
+  "image": "m021.jpg"
+ },
+ {
+  "idx": 22,
+  "name": "LEG CURL/EXTENSION",
+  "series": "ECON V2",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "138 × 117 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier + début",
+   "2-en-1"
+  ],
+  "image": "m022.jpg"
+ },
+ {
+  "idx": 23,
+  "name": "LEG CURL/EXTENSION",
+  "series": "ECON",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "138 × 117 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier + début",
+   "2-en-1"
+  ],
+  "image": "m023.jpg"
+ },
+ {
+  "idx": 24,
+  "name": "LEG CURL/EXTENSION",
+  "series": "PRIME",
+  "price": "2314,99",
+  "cur": "€",
+  "weight": "114",
+  "dims": "140 × 124 × 149 cm",
+  "art": null,
+  "features": [
+   "2-en-1",
+   "Grande amplitude"
+  ],
+  "image": "m024.jpg"
+ },
+ {
+  "idx": 25,
+  "name": "LEG CURL/EXTENSION",
+  "series": null,
+  "price": "1499,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "165 × 165 × 160 cm",
+  "art": null,
+  "features": [
+   "2-en-1"
+  ],
+  "image": "m025.jpg"
+ },
+ {
+  "idx": 26,
+  "name": "LEG CURL/EXTENSION",
+  "series": "ULTRA",
+  "price": "3199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "153 × 117 × 160 cm",
+  "art": null,
+  "features": [
+   "2-en-1"
+  ],
+  "image": "m026.jpg"
+ },
+ {
+  "idx": 27,
+  "name": "LEG CURL/EXTENSION",
+  "series": "DIGITAL STRENGTH",
+  "price": "3301,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "161 × 67 × 125 cm",
+  "art": null,
+  "features": [
+   "2-en-1",
+   "Mode : Standard, Excentrique,",
+   "Isokinétique, Elastique",
+   "Ecran tactile 10,1 pouces"
+  ],
+  "image": "m027.jpg"
+ },
+ {
+  "idx": 28,
+  "name": "LEG EXTENSION",
+  "series": "PRIME",
+  "price": "2514,99",
+  "cur": "€",
+  "weight": "114",
+  "dims": "140 × 124 × 149 cm",
+  "art": null,
+  "features": [
+   "Grande amplitude"
+  ],
+  "image": "m028.jpg"
+ },
+ {
+  "idx": 29,
+  "name": "LEG EXTENSION",
+  "series": null,
+  "price": "2892,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "170 × 110 × 175 cm",
+  "art": null,
+  "features": [],
+  "image": "m029.jpg"
+ },
+ {
+  "idx": 30,
+  "name": "ADDUCTOR/ABDUCTOR",
+  "series": "ECON",
+  "price": "2499,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "120 × 191 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m030.jpg"
+ },
+ {
+  "idx": 31,
+  "name": "ADDUCTOR/ABDUCTOR",
+  "series": "PRIME",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "115",
+  "dims": "120 × 191 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m031.jpg"
+ },
+ {
+  "idx": 32,
+  "name": "ADDUCTOR/ABDUCTOR",
+  "series": "ULTRA",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": "120",
+  "dims": "120 × 191 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m032.jpg"
+ },
+ {
+  "idx": 33,
+  "name": "SEATED LEG PRESS",
+  "series": "ECON V2",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "120",
+  "dims": "120 × 191 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m033.jpg"
+ },
+ {
+  "idx": 34,
+  "name": "SEATED LEG PRESS",
+  "series": "ECON",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "120 × 191 × 157 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m034.jpg"
+ },
+ {
+  "idx": 35,
+  "name": "SEATED LEG PRESS",
+  "series": "PRIME",
+  "price": "3130,99",
+  "cur": "€",
+  "weight": "150",
+  "dims": "186 × 118 × 150 cm",
+  "art": null,
+  "features": [],
+  "image": "m035.jpg"
+ },
+ {
+  "idx": 36,
+  "name": "SEATED LEG PRESS/HACK",
+  "series": "ULTRA",
+  "price": "3222,99",
+  "cur": "€",
+  "weight": "145",
+  "dims": "198 × 102 × 160 cm",
+  "art": null,
+  "features": [
+   "2-en-1",
+   "Plateforme multi position inox"
+  ],
+  "image": "m036.jpg"
+ },
+ {
+  "idx": 37,
+  "name": "LEG PRESS/HACK SQUAT",
+  "series": "DIGITAL STRENGTH",
+  "price": "3754,99",
+  "cur": "€",
+  "weight": "1000",
+  "dims": "186 × 118 × 125 cm",
+  "art": null,
+  "features": [
+   "Mode : Standard, Excentrique,",
+   "Isokinétique, Elastique",
+   "Ecran tactile 10,1 pouces"
+  ],
+  "image": "m037.jpg"
+ },
+ {
+  "idx": 38,
+  "name": "FW HACK SQUAT",
+  "series": "ULTRA",
+  "price": "2599,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "198 × 102 × 160 cm",
+  "art": null,
+  "features": [
+   "Multi réglages",
+   "Plateforme multi position",
+   "Amplitude maximale"
+  ],
+  "image": "m038.jpg"
+ },
+ {
+  "idx": 39,
+  "name": "FW HACK SQUAT/ LEG PRESS",
+  "series": "TITAN",
+  "price": "4299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "206 × 120 × 160 cm",
+  "art": null,
+  "features": [
+   "Multi réglages",
+   "Plateforme multi position",
+   "Amplitude maximale"
+  ],
+  "image": "m039.jpg"
+ },
+ {
+  "idx": 40,
+  "name": "FW HACK SQUAT",
+  "series": "TITAN",
+  "price": "5299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "206 × 120 × 160 cm",
+  "art": null,
+  "features": [
+   "Multi réglages",
+   "Plateforme multi position",
+   "Amplitude maximale"
+  ],
+  "image": "m040.jpg"
+ },
+ {
+  "idx": 41,
+  "name": "FW HACK SQUAT",
+  "series": "RL",
+  "price": "2322,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "198 × 102 × 160 cm",
+  "art": null,
+  "features": [
+   "Multi réglages",
+   "Plateforme multi position",
+   "Amplitude maximale"
+  ],
+  "image": "m041.jpg"
+ },
+ {
+  "idx": 42,
+  "name": "CHEST PRESS CONVERGENT",
+  "series": "ULTRA",
+  "price": "3199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Multi-grip",
+   "Réglage assise"
+  ],
+  "image": "m042.jpg"
+ },
+ {
+  "idx": 43,
+  "name": "CHEST PRESS CONVERGENT",
+  "series": "ELL",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Multi-grip",
+   "Réglage assise"
+  ],
+  "image": "m043.jpg"
+ },
+ {
+  "idx": 44,
+  "name": "CHEST PRESS CONVERGENT",
+  "series": "RL",
+  "price": "2699,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage assise"
+  ],
+  "image": "m044.jpg"
+ },
+ {
+  "idx": 45,
+  "name": "STANDING CALF",
+  "series": "PRIME",
+  "price": "2899,99",
+  "cur": "€",
+  "weight": "110",
+  "dims": "100 × 113 × 165 cm",
+  "art": null,
+  "features": [
+   "Réglage simple et fluide"
+  ],
+  "image": "m045.jpg"
+ },
+ {
+  "idx": 46,
+  "name": "STANDING CALF",
+  "series": "RL",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "120",
+  "dims": "100 × 113 × 165 cm",
+  "art": null,
+  "features": [
+   "Réglage simple et fluide"
+  ],
+  "image": "m046.jpg"
+ },
+ {
+  "idx": 47,
+  "name": "STANDING CALF",
+  "series": "ELL",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "102",
+  "dims": "100 × 113 × 165 cm",
+  "art": null,
+  "features": [
+   "Réglage simple et fluide"
+  ],
+  "image": "m047.jpg"
+ },
+ {
+  "idx": 48,
+  "name": "BICEPS CURL",
+  "series": "ELLI",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": "80",
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier"
+  ],
+  "image": "m048.jpg"
+ },
+ {
+  "idx": 49,
+  "name": "BICEPS CURL",
+  "series": "SHU",
+  "price": "2499,99",
+  "cur": "€",
+  "weight": "70",
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m049.jpg"
+ },
+ {
+  "idx": 50,
+  "name": "BICEPS/TRICEPS",
+  "series": "ULTRA",
+  "price": "3099,99",
+  "cur": "€",
+  "weight": "114",
+  "dims": "138 × 104 × 150 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier",
+   "2-en-1"
+  ],
+  "image": "m050.jpg"
+ },
+ {
+  "idx": 51,
+  "name": "BICEPS CURL",
+  "series": "PRIME",
+  "price": "2099,99",
+  "cur": "€",
+  "weight": "110",
+  "dims": "143 × 113 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m051.jpg"
+ },
+ {
+  "idx": 52,
+  "name": "BICEPS ISO",
+  "series": "ULTRA",
+  "price": "3499,99",
+  "cur": "€",
+  "weight": "80",
+  "dims": "176 × 113 × 160 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m052.jpg"
+ },
+ {
+  "idx": 53,
+  "name": "BICEPS/TRICEPS",
+  "series": "ULTRA",
+  "price": "3099,99",
+  "cur": "€",
+  "weight": "114",
+  "dims": "138 × 104 × 150 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier",
+   "2-en-1"
+  ],
+  "image": "m053.jpg"
+ },
+ {
+  "idx": 54,
+  "name": "CRUNCH SELECT",
+  "series": "PRIME",
+  "price": "4099,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "128 × 100 × 155 cm",
+  "art": null,
+  "features": [
+   "Finitions et réglages"
+  ],
+  "image": "m054.jpg"
+ },
+ {
+  "idx": 55,
+  "name": "ABDOMINAL",
+  "series": "ULTRA",
+  "price": "3399,99",
+  "cur": "€",
+  "weight": "117.5",
+  "dims": "128 × 100 × 155 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m055.jpg"
+ },
+ {
+  "idx": 56,
+  "name": "ABDOMINAL",
+  "series": "PRIME",
+  "price": "2599,99",
+  "cur": "€",
+  "weight": "122",
+  "dims": "128 × 100 × 155 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m056.jpg"
+ },
+ {
+  "idx": 57,
+  "name": "ABDOMINAL",
+  "series": "ECON",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "143 × 133 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m057.jpg"
+ },
+ {
+  "idx": 58,
+  "name": "ABDOMINAL",
+  "series": "ULTRA",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": "122",
+  "dims": "175 × 121 × 243 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m058.jpg"
+ },
+ {
+  "idx": 59,
+  "name": "CHIN & DIP",
+  "series": "ECON V2",
+  "price": "2199,99",
+  "cur": "€",
+  "weight": "100",
+  "dims": "156 × 133 × 152 cm",
+  "art": null,
+  "features": [
+   "Réglage dossier, fluidité"
+  ],
+  "image": "m059.jpg"
+ },
+ {
+  "idx": 60,
+  "name": "FLAT BENCH PRESS V1",
+  "series": "ULTRA",
+  "price": "2099,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "180 × 170 × 110 cm",
+  "art": null,
+  "features": [],
+  "image": "m060.jpg"
+ },
+ {
+  "idx": 61,
+  "name": "FLAT BENCH PRESS",
+  "series": "TITAN",
+  "price": "3299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "210 × 210 × 110 cm",
+  "art": null,
+  "features": [],
+  "image": "m061.jpg"
+ },
+ {
+  "idx": 62,
+  "name": "FLAT BENCH PRESS",
+  "series": "PRIME",
+  "price": "1899,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "180 × 170 × 110 cm",
+  "art": null,
+  "features": [
+   "Convergent",
+   "Réglages et confort"
+  ],
+  "image": "m062.jpg"
+ },
+ {
+  "idx": 63,
+  "name": "DIPS MACHINE",
+  "series": "ULTRA",
+  "price": "1899,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "180 × 135 × 100 cm",
+  "art": "ART00000939",
+  "features": [
+   "Unilateral"
+  ],
+  "image": "m063.jpg"
+ },
+ {
+  "idx": 64,
+  "name": "DIPS MACHINE",
+  "series": "ETE",
+  "price": "2599,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "180 × 135 × 100 cm",
+  "art": null,
+  "features": [
+   "Unilateral"
+  ],
+  "image": "m064.jpg"
+ },
+ {
+  "idx": 65,
+  "name": "DIPS MACHINE",
+  "series": "ULTRA",
+  "price": "1899,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "180 × 135 × 100 cm",
+  "art": null,
+  "features": [
+   "Unilateral"
+  ],
+  "image": "m065.jpg"
+ },
+ {
+  "idx": 66,
+  "name": "DIPS MACHINE",
+  "series": "ULTRA",
+  "price": "1299,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "180 × 135 × 100 cm",
+  "art": null,
+  "features": [],
+  "image": "m066.jpg"
+ },
+ {
+  "idx": 67,
+  "name": "DIPS MACHINE",
+  "series": "ULTRA",
+  "price": "2799,99",
+  "cur": "€",
+  "weight": "500",
+  "dims": "180 × 135 × 100 cm",
+  "art": null,
+  "features": [
+   "Unilateral"
+  ],
+  "image": "m067.jpg"
+ },
+ {
+  "idx": 68,
+  "name": "FUNCTIONAL TRAINER",
+  "series": "ECON",
+  "price": "2899,99",
+  "cur": "€",
+  "weight": "120",
+  "dims": "210 × 86 × 234 cm",
+  "art": null,
+  "features": [],
+  "image": "m068.jpg"
+ },
+ {
+  "idx": 69,
+  "name": "FUNCTIONAL TRAINER",
+  "series": "ULTRA",
+  "price": "2999,99",
+  "cur": "€",
+  "weight": "77",
+  "dims": "110 × 72 × 224 cm",
+  "art": null,
+  "features": [],
+  "image": "m069.jpg"
+ },
+ {
+  "idx": 70,
+  "name": "HIP-THRUST (SMITH)",
+  "series": "ULTRA",
+  "price": "1799,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "207 × 180 × 159 cm",
+  "art": null,
+  "features": [],
+  "image": "m070.jpg"
+ },
+ {
+  "idx": 71,
+  "name": "CHAISE ROMAINE",
+  "series": "ULTRA",
+  "price": "1079,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "120 × 120 × 230 cm",
+  "art": null,
+  "features": [
+   "Multi-grip et confort"
+  ],
+  "image": "m071.jpg"
+ },
+ {
+  "idx": 72,
+  "name": "ROWING BENCH",
+  "series": "ULTRA",
+  "price": "1299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "200 × 153 × 92 cm",
+  "art": null,
+  "features": [
+   "Réglages et confort"
+  ],
+  "image": "m072.jpg"
+ },
+ {
+  "idx": 73,
+  "name": "T-BAR",
+  "series": "ULTRA",
+  "price": "899,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "180 × 113 × 110 cm",
+  "art": null,
+  "features": [
+   "Réglages et confort"
+  ],
+  "image": "m073.jpg"
+ },
+ {
+  "idx": 74,
+  "name": "AMENA’GYM ERGOS",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m074.jpg"
+ },
+ {
+  "idx": 75,
+  "name": "ROWER",
+  "series": "ECON",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "245 × 56 × 57 cm",
+  "art": "ART00000750",
+  "features": [],
+  "image": "m075.jpg"
+ },
+ {
+  "idx": 76,
+  "name": "ASSAULT BIKE",
+  "series": "ECON",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "125 × 60 × 125 cm",
+  "art": "ART00000750",
+  "features": [],
+  "image": "m076.jpg"
+ },
+ {
+  "idx": 77,
+  "name": "SKIAIR",
+  "series": "ECON",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "128 × 64 × 215 cm",
+  "art": "ART00000750",
+  "features": [],
+  "image": "m077.jpg"
+ },
+ {
+  "idx": 78,
+  "name": "AIRBIKE",
+  "series": "ECON",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "132 × 58 × 120 cm",
+  "art": "ART00000750",
+  "features": [],
+  "image": "m078.jpg"
+ },
+ {
+  "idx": 79,
+  "name": "CURVE TREADMILL",
+  "series": "ECON",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "210 × 91 × 161 cm",
+  "art": "ART00000750",
+  "features": [],
+  "image": "m079.jpg"
+ },
+ {
+  "idx": 80,
+  "name": "AMENA’GYM RACKS",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m080.jpg"
+ },
+ {
+  "idx": 81,
+  "name": "F1 RACK",
+  "series": null,
+  "price": "3299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "165 × 225 × 230 cm",
+  "art": null,
+  "features": [],
+  "image": "m081.jpg"
+ },
+ {
+  "idx": 82,
+  "name": "F2 RACK",
+  "series": null,
+  "price": "4299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "165 × 225 × 230 cm",
+  "art": null,
+  "features": [],
+  "image": "m082.jpg"
+ },
+ {
+  "idx": 83,
+  "name": "F3 RACK",
+  "series": null,
+  "price": "5299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "135 × 185 × 230 cm",
+  "art": null,
+  "features": [],
+  "image": "m083.jpg"
+ },
+ {
+  "idx": 84,
+  "name": "CLASSIC RACK",
+  "series": null,
+  "price": "1299,99",
+  "cur": "€",
+  "weight": "1000",
+  "dims": "135 × 135 × 230 cm",
+  "art": null,
+  "features": [],
+  "image": "m084.jpg"
+ },
+ {
+  "idx": 85,
+  "name": "HALF RACK",
+  "series": null,
+  "price": "1699,99",
+  "cur": "€",
+  "weight": "1000",
+  "dims": "148 × 160 × 238 cm",
+  "art": null,
+  "features": [],
+  "image": "m085.jpg"
+ },
+ {
+  "idx": 86,
+  "name": "POWER RACK",
+  "series": null,
+  "price": "2099,99",
+  "cur": "€",
+  "weight": "1000",
+  "dims": "135 × 135 × 230 cm",
+  "art": null,
+  "features": [],
+  "image": "m086.jpg"
+ },
+ {
+  "idx": 87,
+  "name": "MULTI POST RACK",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m087.jpg"
+ },
+ {
+  "idx": 88,
+  "name": "EXTENDED RACK",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m088.jpg"
+ },
+ {
+  "idx": 89,
+  "name": "TEAM RACK",
+  "series": null,
+  "price": "13799,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m089.jpg"
+ },
+ {
+  "idx": 90,
+  "name": "CROSSFIT RACK",
+  "series": null,
+  "price": "8999,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m090.jpg"
+ },
+ {
+  "idx": 91,
+  "name": "COMPOSEZ VOTRE RACK SUR MESURE",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m091.jpg"
+ },
+ {
+  "idx": 92,
+  "name": "UPRIGHT - 230 CM",
+  "series": "RIG",
+  "price": "120,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000705",
+  "features": [],
+  "image": "m092.jpg"
+ },
+ {
+  "idx": 93,
+  "name": "UPRIGHT EXTENSION",
+  "series": "RIG",
+  "price": "39,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000705",
+  "features": [],
+  "image": "m093.jpg"
+ },
+ {
+  "idx": 94,
+  "name": "SHORT CONNECTION",
+  "series": "RIG",
+  "price": "39,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m094.jpg"
+ },
+ {
+  "idx": 95,
+  "name": "MULTIFUNCTIONAL",
+  "series": "RIG",
+  "price": "59,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000717",
+  "features": [],
+  "image": "m095.jpg"
+ },
+ {
+  "idx": 96,
+  "name": "MONKEY BAR",
+  "series": "RIG",
+  "price": "41,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000717",
+  "features": [],
+  "image": "m096.jpg"
+ },
+ {
+  "idx": 97,
+  "name": "DOUBLE MONKEY BAR",
+  "series": "RIG",
+  "price": "77,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000717",
+  "features": [],
+  "image": "m097.jpg"
+ },
+ {
+  "idx": 98,
+  "name": "UPRIGHTS FOR STORAGE",
+  "series": "RIG",
+  "price": "179,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m098.jpg"
+ },
+ {
+  "idx": 99,
+  "name": "ATTACHMENTS &",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m099.jpg"
+ },
+ {
+  "idx": 100,
+  "name": "CABLE ATTACHMENT",
+  "series": "RIG",
+  "price": "1499,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m100.jpg"
+ },
+ {
+  "idx": 101,
+  "name": "SMITH ATTACHMENT",
+  "series": "RIG",
+  "price": "699,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000711",
+  "features": [],
+  "image": "m101.jpg"
+ },
+ {
+  "idx": 102,
+  "name": "LAT PULL DOWN/ROW",
+  "series": "RIG",
+  "price": "229,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m102.jpg"
+ },
+ {
+  "idx": 103,
+  "name": "JAMMERS",
+  "series": "RIG",
+  "price": "314,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000707",
+  "features": [],
+  "image": "m103.jpg"
+ },
+ {
+  "idx": 104,
+  "name": "BELT SQUAT",
+  "series": "RIG",
+  "price": "454,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m104.jpg"
+ },
+ {
+  "idx": 105,
+  "name": "DIP BAR",
+  "series": "RIG",
+  "price": "118,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000715",
+  "features": [],
+  "image": "m105.jpg"
+ },
+ {
+  "idx": 106,
+  "name": "J CUP",
+  "series": "RIG",
+  "price": "99,90",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000702",
+  "features": [],
+  "image": "m106.jpg"
+ },
+ {
+  "idx": 107,
+  "name": "LANDMINE",
+  "series": "RIG",
+  "price": "29,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m107.jpg"
+ },
+ {
+  "idx": 108,
+  "name": "FOAM ROLLER",
+  "series": "RIG",
+  "price": "94,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m108.jpg"
+ },
+ {
+  "idx": 109,
+  "name": "MULTI GRIP BARS",
+  "series": "RIG",
+  "price": "69,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m109.jpg"
+ },
+ {
+  "idx": 110,
+  "name": "FLYING BAR",
+  "series": "RIG",
+  "price": "220,90",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m110.jpg"
+ },
+ {
+  "idx": 111,
+  "name": "SPOTTER ARMS PAIR",
+  "series": "RIG",
+  "price": "140,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m111.jpg"
+ },
+ {
+  "idx": 112,
+  "name": "SAFETY STRAPS",
+  "series": "RIG",
+  "price": "129,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m112.jpg"
+ },
+ {
+  "idx": 113,
+  "name": "SAFETY PINS",
+  "series": "RIG",
+  "price": "64,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m113.jpg"
+ },
+ {
+  "idx": 114,
+  "name": "DOUBLE CIBLE",
+  "series": "RIG",
+  "price": "89,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m114.jpg"
+ },
+ {
+  "idx": 115,
+  "name": "TRAWLER + HOLDER",
+  "series": "RIG",
+  "price": "130,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m115.jpg"
+ },
+ {
+  "idx": 116,
+  "name": "PEG BOARD",
+  "series": "RIG",
+  "price": "198,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m116.jpg"
+ },
+ {
+  "idx": 117,
+  "name": "WOODEN LADDER",
+  "series": "RIG",
+  "price": "499,99",
+  "cur": "TTC",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m117.jpg"
+ },
+ {
+  "idx": 118,
+  "name": "ROPE ANCHOR",
+  "series": "RIG",
+  "price": "17,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m118.jpg"
+ },
+ {
+  "idx": 119,
+  "name": "STORAGES",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m119.jpg"
+ },
+ {
+  "idx": 120,
+  "name": "DUMBBELLS PLATE",
+  "series": "RIG",
+  "price": "129,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m120.jpg"
+ },
+ {
+  "idx": 121,
+  "name": "WALL BALLS AND",
+  "series": "RIG",
+  "price": "82,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m121.jpg"
+ },
+ {
+  "idx": 122,
+  "name": "BUMPER PLATE BLOCK",
+  "series": "RIG",
+  "price": "20,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m122.jpg"
+ },
+ {
+  "idx": 123,
+  "name": "BAR HOLDER",
+  "series": "RIG",
+  "price": "25,50",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000718",
+  "features": [],
+  "image": "m123.jpg"
+ },
+ {
+  "idx": 124,
+  "name": "WEIGHT PLATE",
+  "series": "RIG",
+  "price": "31,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m124.jpg"
+ },
+ {
+  "idx": 125,
+  "name": "KETTLEBELL/BAG",
+  "series": "RIG",
+  "price": "94,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m125.jpg"
+ },
+ {
+  "idx": 126,
+  "name": "HOOK",
+  "series": "RIG",
+  "price": "12,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m126.jpg"
+ },
+ {
+  "idx": 127,
+  "name": "ADJUSTABLE MAT",
+  "series": "RIG",
+  "price": "55,90",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m127.jpg"
+ },
+ {
+  "idx": 128,
+  "name": "AMENA’GYM BENCHES",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m128.jpg"
+ },
+ {
+  "idx": 129,
+  "name": "FLAT BENCH",
+  "series": "ECON",
+  "price": "199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m129.jpg"
+ },
+ {
+  "idx": 130,
+  "name": "FLAT BENCH",
+  "series": "PRIME",
+  "price": "269,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "141 × 65 × 40 cm",
+  "art": null,
+  "features": [],
+  "image": "m130.jpg"
+ },
+ {
+  "idx": 131,
+  "name": "ADJUSTABLE BENCH 1",
+  "series": "ECON",
+  "price": "499,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "135 × 65 × 44 cm",
+  "art": null,
+  "features": [],
+  "image": "m131.jpg"
+ },
+ {
+  "idx": 132,
+  "name": "ADJUSTABLE BENCH 2",
+  "series": "PRIME",
+  "price": "642,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "136 × 45 × 42 cm",
+  "art": null,
+  "features": [],
+  "image": "m132.jpg"
+ },
+ {
+  "idx": 133,
+  "name": "ABDOMINAL BENCH 3",
+  "series": "ULTRA",
+  "price": "749,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "173 × 63 × 92 cm",
+  "art": null,
+  "features": [
+   "Plusieurs réglages"
+  ],
+  "image": "m133.jpg"
+ },
+ {
+  "idx": 134,
+  "name": "ABDOMINAL BENCH",
+  "series": "PRIME",
+  "price": "719,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "173 × 63 × 92 cm",
+  "art": null,
+  "features": [
+   "Plusieurs réglages"
+  ],
+  "image": "m134.jpg"
+ },
+ {
+  "idx": 135,
+  "name": "ABDOMINAL BENCH",
+  "series": "ULTRA",
+  "price": "829,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "173 × 63 × 92 cm",
+  "art": null,
+  "features": [],
+  "image": "m135.jpg"
+ },
+ {
+  "idx": 136,
+  "name": "ABDOMINAL BENCH",
+  "series": "ULTRA",
+  "price": "829,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "173 × 63 × 92 cm",
+  "art": null,
+  "features": [],
+  "image": "m136.jpg"
+ },
+ {
+  "idx": 137,
+  "name": "AMENA’GYM WEIGHTS &",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m137.jpg"
+ },
+ {
+  "idx": 138,
+  "name": "1 - 10KG CHROME SET",
+  "series": null,
+  "price": "549,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m138.jpg"
+ },
+ {
+  "idx": 139,
+  "name": "1 - 10KG HEXAGON",
+  "series": null,
+  "price": "399,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m139.jpg"
+ },
+ {
+  "idx": 140,
+  "name": "12,5- 35KG HEXAGON",
+  "series": null,
+  "price": "1799,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m140.jpg"
+ },
+ {
+  "idx": 141,
+  "name": "12,5 - 45KG HEXAGON",
+  "series": null,
+  "price": "2099,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m141.jpg"
+ },
+ {
+  "idx": 142,
+  "name": "ADJUSTABLE DUMBELLS",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m142.jpg"
+ },
+ {
+  "idx": 143,
+  "name": "WEIGHT PLAYTE",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m143.jpg"
+ },
+ {
+  "idx": 144,
+  "name": "1,25 - 25KG RUBBER",
+  "series": null,
+  "price": "15,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m144.jpg"
+ },
+ {
+  "idx": 145,
+  "name": "5 - 25KG BUMPER",
+  "series": null,
+  "price": "37,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m145.jpg"
+ },
+ {
+  "idx": 146,
+  "name": "0,25 - 25KG ALUMINIUM",
+  "series": null,
+  "price": "9,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m146.jpg"
+ },
+ {
+  "idx": 147,
+  "name": "0,25 - 25KG STEEL",
+  "series": null,
+  "price": "25,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m147.jpg"
+ },
+ {
+  "idx": 148,
+  "name": "BARS",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m148.jpg"
+ },
+ {
+  "idx": 149,
+  "name": "TRICEPS BAR",
+  "series": "ECON",
+  "price": "62,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m149.jpg"
+ },
+ {
+  "idx": 150,
+  "name": "CURL BAR",
+  "series": "ECON",
+  "price": "64,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m150.jpg"
+ },
+ {
+  "idx": 151,
+  "name": "OLYMPIC SWISS BAR",
+  "series": "ECON",
+  "price": "180,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [
+   "MULTI GRIP"
+  ],
+  "image": "m151.jpg"
+ },
+ {
+  "idx": 152,
+  "name": "SQUAT BAR",
+  "series": "ECON",
+  "price": "179,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m152.jpg"
+ },
+ {
+  "idx": 153,
+  "name": "TRAP BAR",
+  "series": "ECON",
+  "price": "155,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m153.jpg"
+ },
+ {
+  "idx": 154,
+  "name": "OPEN HEX BAR",
+  "series": "ECON",
+  "price": "229,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m154.jpg"
+ },
+ {
+  "idx": 155,
+  "name": "OLYMPIC BAR",
+  "series": "ECON",
+  "price": "104,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m155.jpg"
+ },
+ {
+  "idx": 156,
+  "name": "COMPACT OLYMPIC",
+  "series": "ECON",
+  "price": "79,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m156.jpg"
+ },
+ {
+  "idx": 157,
+  "name": "OLYMPIC BAR",
+  "series": "PRIME",
+  "price": "269,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m157.jpg"
+ },
+ {
+  "idx": 158,
+  "name": "POWERLIFTING BAR",
+  "series": "ULTRA",
+  "price": "264,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m158.jpg"
+ },
+ {
+  "idx": 159,
+  "name": "OLYMPIC BAR",
+  "series": "CERAKOTE",
+  "price": "239,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m159.jpg"
+ },
+ {
+  "idx": 160,
+  "name": "BARBELL JACK",
+  "series": null,
+  "price": "39,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m160.jpg"
+ },
+ {
+  "idx": 161,
+  "name": "CLIP COLLAR",
+  "series": null,
+  "price": "19,99",
+  "cur": "TTC",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m161.jpg"
+ },
+ {
+  "idx": 162,
+  "name": "MAGNETIC COLLAR",
+  "series": null,
+  "price": "24,99",
+  "cur": "TTC",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m162.jpg"
+ },
+ {
+  "idx": 163,
+  "name": "AMENA’GYM STORAGE",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m163.jpg"
+ },
+ {
+  "idx": 164,
+  "name": "HEXA DUMBBELL",
+  "series": null,
+  "price": "244,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m164.jpg"
+ },
+ {
+  "idx": 165,
+  "name": "ROUND DUMBBELL",
+  "series": null,
+  "price": "469,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m165.jpg"
+ },
+ {
+  "idx": 166,
+  "name": "DUMBBELL TREE",
+  "series": null,
+  "price": "359,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m166.jpg"
+ },
+ {
+  "idx": 167,
+  "name": "KETTLEBELLS RACK",
+  "series": null,
+  "price": "259,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m167.jpg"
+ },
+ {
+  "idx": 168,
+  "name": "BALLS & BAGS",
+  "series": null,
+  "price": "179,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m168.jpg"
+ },
+ {
+  "idx": 169,
+  "name": "GYM BALLS RACK",
+  "series": null,
+  "price": "129,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m169.jpg"
+ },
+ {
+  "idx": 170,
+  "name": "WEIGHT PLATE RACK",
+  "series": null,
+  "price": "199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m170.jpg"
+ },
+ {
+  "idx": 171,
+  "name": "STANDING STEEL",
+  "series": null,
+  "price": "349,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m171.jpg"
+ },
+ {
+  "idx": 172,
+  "name": "WEIGHT PLATE TREE",
+  "series": null,
+  "price": "264,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m172.jpg"
+ },
+ {
+  "idx": 173,
+  "name": "WEIGHT PLATE RACK",
+  "series": null,
+  "price": "179,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m173.jpg"
+ },
+ {
+  "idx": 174,
+  "name": "VERTICAL BAR",
+  "series": null,
+  "price": "154,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m174.jpg"
+ },
+ {
+  "idx": 175,
+  "name": "HANDLES RACK",
+  "series": null,
+  "price": "289,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m175.jpg"
+ },
+ {
+  "idx": 176,
+  "name": "BAND & BELT",
+  "series": null,
+  "price": "46,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m176.jpg"
+ },
+ {
+  "idx": 177,
+  "name": "FREE MAT HANGER",
+  "series": null,
+  "price": "159,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m177.jpg"
+ },
+ {
+  "idx": 178,
+  "name": "ADJUSTABLE HOLDER",
+  "series": null,
+  "price": "49,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m178.jpg"
+ },
+ {
+  "idx": 179,
+  "name": "MAGNESIUM RACK",
+  "series": null,
+  "price": "149,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m179.jpg"
+ },
+ {
+  "idx": 180,
+  "name": "AMENA’GYM FUNCTIONAL",
+  "series": "FUNCTIONAL",
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m180.jpg"
+ },
+ {
+  "idx": 181,
+  "name": "YOGA MAT",
+  "series": null,
+  "price": "41,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m181.jpg"
+ },
+ {
+  "idx": 182,
+  "name": "PILATE BALL",
+  "series": null,
+  "price": "3,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m182.jpg"
+ },
+ {
+  "idx": 183,
+  "name": "GYM/SWISS BALL",
+  "series": null,
+  "price": "18,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m183.jpg"
+ },
+ {
+  "idx": 184,
+  "name": "YOGA BLOCK",
+  "series": null,
+  "price": "12,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m184.jpg"
+ },
+ {
+  "idx": 185,
+  "name": "WALL LADDER",
+  "series": null,
+  "price": "299,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m185.jpg"
+ },
+ {
+  "idx": 186,
+  "name": "AEROBIC STEP",
+  "series": null,
+  "price": "89,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "90 × 35 × 25 cm",
+  "art": null,
+  "features": [],
+  "image": "m186.jpg"
+ },
+ {
+  "idx": 187,
+  "name": "ELASTIQUES",
+  "series": null,
+  "price": "12,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m187.jpg"
+ },
+ {
+  "idx": 188,
+  "name": "MINI BAND SET",
+  "series": null,
+  "price": "14,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m188.jpg"
+ },
+ {
+  "idx": 189,
+  "name": "MINI BAND SET",
+  "series": null,
+  "price": "15,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m189.jpg"
+ },
+ {
+  "idx": 190,
+  "name": "4 - 32KG KETTLEBELL",
+  "series": "IRON",
+  "price": "30,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m190.jpg"
+ },
+ {
+  "idx": 191,
+  "name": "5 - 25KG SANDBAG",
+  "series": "CARBON",
+  "price": "65,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m191.jpg"
+ },
+ {
+  "idx": 192,
+  "name": "3 - 15KG WALL BALL",
+  "series": "CARBON",
+  "price": "47,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m192.jpg"
+ },
+ {
+  "idx": 193,
+  "name": "4 - 10KG SLAM BALL",
+  "series": "FUNCTIONAL",
+  "price": "18,90",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m193.jpg"
+ },
+ {
+  "idx": 194,
+  "name": "1 - 5 KG MED BALL",
+  "series": "FUNCTIONAL",
+  "price": "24,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m194.jpg"
+ },
+ {
+  "idx": 195,
+  "name": "PLYOBOX SET",
+  "series": "CARBON",
+  "price": "899,90",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m195.jpg"
+ },
+ {
+  "idx": 196,
+  "name": "SOFT PLYO BOX",
+  "series": "CARBON",
+  "price": "199,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m196.jpg"
+ },
+ {
+  "idx": 197,
+  "name": "WOODEN PLYOBOX",
+  "series": "FUNCTIONAL",
+  "price": "167,90",
+  "cur": "€",
+  "weight": null,
+  "dims": "61 × 51 × 76 cm",
+  "art": null,
+  "features": [],
+  "image": "m197.jpg"
+ },
+ {
+  "idx": 198,
+  "name": "ANGLED GLUTE BOX",
+  "series": "CARBON",
+  "price": "194,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m198.jpg"
+ },
+ {
+  "idx": 199,
+  "name": "DROP PADS",
+  "series": "CARBON",
+  "price": "179,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000739",
+  "features": [],
+  "image": "m199.jpg"
+ },
+ {
+  "idx": 200,
+  "name": "SQUAT BLOCK",
+  "series": "FUNCTIONAL",
+  "price": "48,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m200.jpg"
+ },
+ {
+  "idx": 201,
+  "name": "BATTLE ROPE",
+  "series": "FUNCTIONAL",
+  "price": "79,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m201.jpg"
+ },
+ {
+  "idx": 202,
+  "name": "CLIMBING ROPE",
+  "series": "FUNCTIONAL",
+  "price": "49,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m202.jpg"
+ },
+ {
+  "idx": 203,
+  "name": "WOODEN GYM RINGS",
+  "series": "FUNCTIONAL",
+  "price": "49,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m203.jpg"
+ },
+ {
+  "idx": 204,
+  "name": "TRX BAND",
+  "series": null,
+  "price": "26,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": "ART00000796",
+  "features": [],
+  "image": "m204.jpg"
+ },
+ {
+  "idx": 205,
+  "name": "BALANCE PAD",
+  "series": "FUNCTIONAL",
+  "price": "99,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m205.jpg"
+ },
+ {
+  "idx": 206,
+  "name": "BALANCE CUSSION",
+  "series": "FUNCTIONAL",
+  "price": "19,99",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m206.jpg"
+ },
+ {
+  "idx": 207,
+  "name": "SPEED ROPE",
+  "series": "FUNCTIONAL",
+  "price": "15,49",
+  "cur": "€",
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m207.jpg"
+ },
+ {
+  "idx": 208,
+  "name": "CROSSFIT SLED",
+  "series": "FUNCTIONAL",
+  "price": "204,99",
+  "cur": "€",
+  "weight": null,
+  "dims": "108 × 59 × 105 cm",
+  "art": null,
+  "features": [],
+  "image": "m208.jpg"
+ },
+ {
+  "idx": 209,
+  "name": "PILATES REFORMER",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m209.jpg"
+ },
+ {
+  "idx": 211,
+  "name": "DALLES PLEINES",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m211.jpg"
+ },
+ {
+  "idx": 212,
+  "name": "DALLES IMPACT 1X1",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m212.jpg"
+ },
+ {
+  "idx": 213,
+  "name": "DALLES SPARK 1X1",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m213.jpg"
+ },
+ {
+  "idx": 214,
+  "name": "DALLES PREMIUM 1X1",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m214.jpg"
+ },
+ {
+  "idx": 215,
+  "name": "DALLES PREMIUM 1X1",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m215.jpg"
+ },
+ {
+  "idx": 216,
+  "name": "VIRGIN RUBBER 1X1",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": null,
+  "art": null,
+  "features": [],
+  "image": "m216.jpg"
+ },
+ {
+  "idx": 217,
+  "name": "POWERLIFTING",
+  "series": null,
+  "price": null,
+  "cur": null,
+  "weight": null,
+  "dims": "205 × 305 × 10 cm",
+  "art": null,
+  "features": [
+   "Possibilité de"
+  ],
+  "image": "m217.jpg"
+ }
+]
