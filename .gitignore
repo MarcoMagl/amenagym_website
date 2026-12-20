@@ -11,3 +11,6 @@ Thumbs.db
 .idea/
 .vscode/
 .DS_Store
+
+# Source photo uploads (optimized copies live in images/realizations/)
+/realizations/
