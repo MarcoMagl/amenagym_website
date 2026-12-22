@@ -12,5 +12,6 @@ Thumbs.db
 .vscode/
 .DS_Store
 
-# Source photo uploads (optimized copies live in images/realizations/)
+# Source photo uploads (optimized copies live in images/realizations/, images/showroom/)
 /realizations/
+/source/

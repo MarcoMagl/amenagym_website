@@ -1,0 +1,112 @@
+/* ================= Showroom ================= */
+.showroom-carousel {
+  position: relative;
+  width: 100%;
+  background: var(--cta-bg); /* always-dark band (var(--ink) flips light in dark mode) */
+  padding: clamp(3rem, 7vw, 5rem) 0 clamp(2rem, 4vw, 3rem);
+  overflow: hidden;
+}
+
+/* Intro, centered above the stage */
+.showroom-kicker {
+  text-align: center;
+  max-width: 1180px;
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  padding: 0 1.25rem;
+}
+.showroom-kicker .kicker { color: var(--accent); letter-spacing: .18em; margin: 0; }
+.showroom-kicker h1 {
+  color: #fff;
+  font-size: clamp(1.9rem, 4.4vw, 3rem);
+  line-height: 1.1;
+  margin: .5rem 0 0;
+}
+
+/* Portrait stage: matches the 3:4 showroom photos so nothing is cropped */
+.showroom-stage {
+  position: relative;
+  width: min(660px, 94vw);
+  height: min(72vh, 720px);
+  margin: 0 auto;
+}
+
+.showroom-slide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transition: opacity 0.85s ease;
+}
+.showroom-slide.is-active { opacity: 1; }
+
+.showroom-slide img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+}
+
+/* Arrows, flush with the stage edges */
+.showroom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  background: rgba(24, 26, 22, 0.4);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+.showroom-arrow:hover,
+.showroom-arrow:focus-visible { background: var(--brand); border-color: var(--brand); }
+.showroom-arrow:active { transform: translateY(-50%) scale(0.94); }
+.showroom-arrow svg { width: 22px; height: 22px; fill: currentColor; }
+.showroom-prev { left: -14px; }
+.showroom-next { right: -14px; }
+
+/* Dots, centered row under the stage */
+.showroom-dots {
+  display: flex;
+  gap: 0.55rem;
+  justify-content: center;
+  margin-top: clamp(1.4rem, 3vw, 2rem);
+}
+.showroom-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+.showroom-dot.is-active { background: #fff; transform: scale(1.25); }
+.showroom-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (hover: hover) {
+  .showroom-arrow:hover,
+  .showroom-dot:hover { background: rgba(255, 255, 255, 0.9); }
+}
+
+@media (max-width: 640px) {
+  .showroom-prev { left: -6px; }
+  .showroom-next { right: -6px; }
+  .showroom-arrow { width: 40px; height: 40px; }
+  .showroom-arrow svg { width: 18px; height: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .showroom-slide { transition: none; }
+}
