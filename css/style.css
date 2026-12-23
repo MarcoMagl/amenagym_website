@@ -306,7 +306,12 @@ a { color: inherit; text-decoration: none; }
   width: max-content;
   animation: marquee-scroll 52s linear infinite;
 }
-.marquee-track:hover { animation-play-state: paused; }
+/* Pause au survol : uniquement sur les appareils à vrai pointeur (souris).
+   Sur tactile, :hover reste « collé » après un tap et figerait la bande
+   définitivement — on désactive donc le pause au survol sur mobile. */
+@media (hover: hover) {
+  .marquee-track:hover { animation-play-state: paused; }
+}
 
 .marquee-track img {
   height: 72px;
